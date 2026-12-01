@@ -41,22 +41,22 @@ The objective is to identify sales trends, understand product and store performa
 ## Visualizations
 
 ### Monthly Revenue Trend
-![Monthly Revenue](monthly_revenue_trend.png)
+![Monthly Revenue](outputs/charts/monthly_revenue_trend.png)
 
 ### Revenue by Product Category
-![Category Revenue](revenue_by_category.png)
+![Category Revenue](outputs/charts/revenue_by_category.png)
 
 ### Top 5 Products by Revenue
-![Top Products](top_5_products_revenue.png)
+![Top Products](outputs/charts/top_5_products_revenue.png)
 
 ### Hourly Revenue
-![Hourly Revenue](hourly_revenue.png)
+![Hourly Revenue](outputs/charts/hourly_revenue.png)
 
 ### Store Revenue Comparison
-![Store Revenue](store_revenue_comparison.png)
+![Store Revenue](outputs/charts/store_revenue_comparison.png)
 
 ### Revenue Distribution
-![Revenue Distribution](revenue_distribution.png)
+![Revenue Distribution](outputs/charts/revenue_distribution.png)
 
 ## Project Workflow
 1. Data loading and inspection
