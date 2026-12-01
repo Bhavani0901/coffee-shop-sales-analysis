@@ -1,0 +1,33 @@
+COFFEE SHOP SALES ANALYSIS
+=============================================
+
+PROJECT OVERVIEW
+---------------------------------------------
+Dataset: Coffee Shop Sales
+Analysis Period: January 2023 - June 2023
+Total Records: 149,116
+Total Revenue: $698,812.33
+
+KEY BUSINESS FINDINGS
+---------------------------------------------
+Best Revenue Month: June ($166,485.88)
+Lowest Revenue Month: February ($76,145.19)
+Top Product Category: Coffee ($269,952.45)
+Top Product: Barista Espresso ($91,406.20)
+Peak Revenue Hour: 10:00 ($88,673.39)
+Top Store: Hell's Kitchen ($236,511.17)
+
+TOP 5 PRODUCTS BY REVENUE
+---------------------------------------------
+Barista Espresso: $91,406.20
+Brewed Chai tea: $77,081.95
+Hot chocolate: $72,416.00
+Gourmet brewed coffee: $70,034.60
+Brewed Black tea: $47,932.00
+
+BUSINESS RECOMMENDATIONS
+---------------------------------------------
+1. Investigate the factors contributing to the strongest monthly sales.
+2. Maintain adequate inventory for high-revenue product categories.
+3. Align staffing and product preparation with peak sales hours.
+4. Investigate low-performing periods and store locations to identify improvement opportunities.
